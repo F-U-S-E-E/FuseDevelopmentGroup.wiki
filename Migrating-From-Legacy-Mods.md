@@ -1,10 +1,8 @@
-# Migrating From Legacy Mods (as a mod author)
+# Migrating From Legacy Mods
 
 FUSE replaces the legacy Railroader modding stack. This guide covers moving an
 existing install — Railloader, Strange Customs, ConfusingSupplements, For Your
 Convenience, or Alina's Map Mod — over to FUSE packages.
-
-IMPORTANT: If you are an end user just trying to make your existing mods work, this guide is ****not for you,**** this guide is for mod authors who want to migrate their legacy mods to the native FUSE format.
 
 If you are setting up a fresh install with no legacy mods, you do not need this
 page. See [GETTING_STARTED.md](Getting-Started).
