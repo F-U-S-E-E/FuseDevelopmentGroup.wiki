@@ -3,6 +3,7 @@
 **Players**
 
 - [Getting Started](Getting-Started)
+- [Install Convert Or Author](Install-Convert-Or-Author)
 - [FAQ](FAQ)
 - [Migrating From Legacy Mods](Migrating-From-Legacy-Mods)
 - [Settings](Settings)
@@ -15,5 +16,7 @@
 
 - [Converter](Converter)
 - [Package Author Guide](Package-Author-Guide)
+- [Authoring Recipes](Authoring-Recipes)
 - [External Editor](External-Editor)
+- [Map Authoring Coverage](Map-Authoring-Coverage)
 

@@ -17,7 +17,8 @@ The `2025.1.x` line. FUSE logs its version report at startup in `FUSE.log`.
 ### Do I need Railloader as well?
 
 No. FUSE replaces it. Running both means two loaders are live at once, and FUSE
-warns when it finds a leftover `Railloader.dll` or `Railloader.Interchange.dll`.
+warns when it finds a leftover `Railloader.dll`, `Railloader.Injector.dll`, or
+`Railloader.Interchange.dll`.
 
 ### Is FUSE free and open source?
 
@@ -58,8 +59,11 @@ No. A package that faults is reported and skipped; unrelated packages still load
 
 ### Can I run my old mods?
 
-Data mods convert. Run them through the converter to produce a `*.FUSE` package —
-see [MIGRATION_FROM_LEGACY.md](Migrating-From-Legacy-Mods).
+RailLoader JSON data mods can convert. Run them through the converter to produce
+a `*.FUSE` package — see
+[MIGRATION_FROM_LEGACY.md](Migrating-From-Legacy-Mods). Asset packs and Alina
+map-tile packages install directly because FUSE loads their supported legacy
+formats; converting them would only create a misleading empty wrapper.
 
 Script mods that ship `.dll` logic do not convert. Neither do rolling stock,
 locomotive, and car mods, except audio definitions FUSE can import.
@@ -131,6 +135,13 @@ rather than fixing it. See [SETTINGS.md](Settings#performance-diagnostics).
 
 Note that load time scales with how much your packages actually change: track
 segments, scenery, and industries all cost time to apply.
+
+Current builds also name the slowest measured FUSE runtime-pump phase on a
+logged spike. `fusePumpWorstPhase='none measured'` means the detector did not
+find expensive work in FUSE's own per-frame pump; correlate that timestamp with
+the surrounding game and third-party logs instead. Equipment warm-up completion
+lines include the slowest asset store and how many stores crossed the slow-store
+threshold, which is the useful evidence for a buy-menu delay report.
 
 ### Should I leave the debug overlays on?
 
