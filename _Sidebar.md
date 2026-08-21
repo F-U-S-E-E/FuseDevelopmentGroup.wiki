@@ -1,4 +1,4 @@
-**[FUSE](Home)**
+﻿**[FUSE](Home)**
 
 **Players**
 
@@ -7,6 +7,7 @@
 - [FAQ](FAQ)
 - [Migrating From Legacy Mods](Migrating-From-Legacy-Mods)
 - [Settings](Settings)
+- [Performance Testing](Performance-Testing)
 - [Console Commands](Console-Commands)
 - [Troubleshooting](Troubleshooting)
 - [Known Issues](Known-Issues)

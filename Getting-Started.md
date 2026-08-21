@@ -1,10 +1,10 @@
-# Getting Started
+﻿# Getting Started
 
 This guide takes you from a clean Railroader install to a working FUSE setup with
 a package loaded.
 
 Migrating from Railloader or another legacy stack? Read
-[MIGRATION_FROM_LEGACY.md](Migrating-From-Legacy-Mods) first — the order of
+[MIGRATION_FROM_LEGACY.md](Migrating-From-Legacy-Mods) first â€” the order of
 operations matters there.
 
 ## Before You Start
@@ -37,7 +37,7 @@ alongside FUSE itself. A native package does not have to use `.FUSE` in its
 folder name; its `Info.json` and declared data files identify it.
 
 1. Place each `*.FUSE` package folder in `Railroader/Mods`.
-2. Install any asset packs the package requires — route packages usually depend on
+2. Install any asset packs the package requires â€” route packages usually depend on
    at least one.
 3. Start the game and load a map.
 
@@ -45,7 +45,7 @@ FUSE respects UMM's enabled checkbox for any package folder UMM can see. Uncheck
 a converted route/audio package or a directly installed asset package there marks
 it disabled in FUSE too, and its track, data, or assets are not loaded.
 
-Converting a legacy mod into a `*.FUSE` package is the converter's job — see
+Converting a legacy mod into a `*.FUSE` package is the converter's job â€” see
 [FUSE_CONVERTER.md](Converter).
 
 ## Verify It Worked
@@ -66,7 +66,7 @@ Then confirm your packages are actually present:
 ```
 
 Every package you installed should be listed and applied. A package that is
-missing here was never discovered — check that it is in `Railroader/Mods` and
+missing here was never discovered â€” check that it is in `Railroader/Mods` and
 enabled in UMM. A package listed as faulted was found but isolated.
 `/fuse.report` names the package and source file; `/fuse.report json` includes
 structured paths and JSON locations for mod authors.
@@ -75,14 +75,14 @@ structured paths and JSON locations for mod authors.
 
 The FUSE icon in the top bar opens the in-game menu.
 
-- **Status** — the latest load report.
-- **Tools** — the Object Inspector, dependency/asset reports, **Live
+- **Status** â€” the latest load report.
+- **Tools** â€” the Object Inspector, dependency/asset reports, **Live
   Diagnostics**, scenery benchmarks, and Runtime Actions (`Reload Track/Data`,
   `Reload Terrain`, `Rebuild Caches`). Live Diagnostics can filter/copy the
   recent FUSE log or open an optional continuously scrolling Windows console.
 
 Routine Unity exceptions and compatibility-guard counters belong under **Tools
-→ Live Diagnostics**. They do not by themselves make the Status page unhealthy;
+â†’ Live Diagnostics**. They do not by themselves make the Status page unhealthy;
 use the symptom and package/asset/graph findings to decide whether a report is
 actionable.
 
@@ -127,7 +127,7 @@ will load.
 
 ## If Something Goes Wrong
 
-Start with [TROUBLESHOOTING.md](Troubleshooting) — it maps symptoms to the
+Start with [TROUBLESHOOTING.md](Troubleshooting) â€” it maps symptoms to the
 command that explains them. [FAQ.md](FAQ) covers the common questions.
 
 When reporting a problem, include `FUSE.log`, `Player.log`, and the output of
@@ -135,9 +135,9 @@ When reporting a problem, include `FUSE.log`, `Player.log`, and the output of
 
 ## Next Steps
 
-- [SETTINGS.md](Settings) — what you can configure
-- [CONSOLE_COMMANDS.md](Console-Commands) — full command reference
-- [PACKAGE_AUTHOR_GUIDE.md](Package-Author-Guide) — making your own packages
+- [SETTINGS.md](Settings) â€” what you can configure
+- [CONSOLE_COMMANDS.md](Console-Commands) â€” full command reference
+- [PACKAGE_AUTHOR_GUIDE.md](Package-Author-Guide) â€” making your own packages
 
 ---
 

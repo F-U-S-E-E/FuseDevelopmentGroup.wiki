@@ -1,4 +1,4 @@
-# Console Command Reference
+﻿# Console Command Reference
 
 FUSE registers its commands with Railroader's in-game console. Open the console,
 type the command, and press Enter. Every command returns text in the console; the
@@ -29,14 +29,14 @@ recovery commands at the end of this page.
 | [`/fuse.dumpruntimegraph`](#fusedumpruntimegraph) | Write the active post-FUSE graph |
 | [`/fuse.dumpmandelas`](#fusedumpmandelas) | Write scene clone and world path data |
 | [`/fuse.dumpprogression`](#fusedumpprogression) | Write the live progression graph |
-| [`/fuse.reapply`](#fusereapply-experimental) | **Experimental** — re-apply resident definitions |
-| [`/fuse.restore`](#fuserestore-experimental) | **Experimental** — reload from disk and reapply |
+| [`/fuse.reapply`](#fusereapply-experimental) | **Experimental** â€” re-apply resident definitions |
+| [`/fuse.restore`](#fuserestore-experimental) | **Experimental** â€” reload from disk and reapply |
 
 ## Status And Packages
 
 ### `/fuse.report`
 
-Shows the last FUSE map-load report — the same summary the startup toast
+Shows the last FUSE map-load report â€” the same summary the startup toast
 abbreviates.
 
 ```
@@ -53,7 +53,7 @@ bug report because it does not wrap or truncate:
 ### `/fuse.loaded`
 
 Lists every loaded FUSE package with its applied/faulted state. This is the first
-command to run when a package's content is missing from the world — a package
+command to run when a package's content is missing from the world â€” a package
 that faulted during apply still appears here, with the fault recorded.
 
 A faulted package does not stop unrelated packages from loading.
@@ -71,12 +71,12 @@ GitHub. The result also lands in `FUSE.log` and on the FUSE window's Status page
 A newer *stable* release shows a download link; release candidates are ignored,
 and a local or development build (version `0.0.0`) reports that the check does not
 run for it. The `EnableUpdateCheck` setting only governs the automatic startup
-check; this command always checks on demand — see
+check; this command always checks on demand â€” see
 [SETTINGS.md](Settings#enableupdatecheck).
 
 ### `/fuse.conflicts`
 
-Lists registry conflicts — cases where two packages claimed ownership of the same
+Lists registry conflicts â€” cases where two packages claimed ownership of the same
 object id. An empty list is the healthy result.
 
 Conflicts are the expected outcome of loading a legacy route and its converted
@@ -93,7 +93,7 @@ and warnings with the offending field and error code.
 ```
 
 The `<modId>` argument is required; without it the command prints its usage line.
-If the id is not loaded, the command says so rather than failing silently — check
+If the id is not loaded, the command says so rather than failing silently â€” check
 the spelling against `/fuse.loaded`.
 
 Each line is formatted as `[error]` or `[warn ]` followed by the field, message,
@@ -113,7 +113,7 @@ for example) are the filter values `/fuse.segments.audit` accepts.
 
 ### `/fuse.segments.audit`
 
-Audits FUSE-tracked segments for visual renderer state — the command to reach for
+Audits FUSE-tracked segments for visual renderer state â€” the command to reach for
 when track exists in the graph but nothing is drawn on screen. It reports, per
 group, how many segments have no renderer, have renderers but none enabled, or are
 inactive, and flags which segments FUSE claims versus vanilla.
@@ -125,7 +125,7 @@ inactive, and flags which segments FUSE claims versus vanilla.
 ```
 
 The first non-flag argument filters by group id. Adding `verbose` (or `-v` /
-`--verbose`) emits per-segment lines instead of group summaries — expect long
+`--verbose`) emits per-segment lines instead of group summaries â€” expect long
 output on a full route.
 
 Requires a populated graph; before a map finishes loading it reports that and
@@ -166,7 +166,7 @@ assuming the package is at fault.
 
 ### `/fuse.suppressions`
 
-Lists active FUSE world suppressions — base-game world objects a package asked
+Lists active FUSE world suppressions â€” base-game world objects a package asked
 FUSE to hide.
 
 ### `/fuse.patches`
@@ -184,7 +184,7 @@ attach them to bug reports rather than pasting their contents.
 ### `/fuse.dumpgraph`
 
 Writes FUSE's captured *original* Railroader track graph to
-`FUSE-original-graph.json` — the graph as it existed before FUSE applied anything.
+`FUSE-original-graph.json` â€” the graph as it existed before FUSE applied anything.
 
 ### `/fuse.dumpruntimegraph`
 
@@ -196,7 +196,7 @@ what a package changed about the track.
 ### `/fuse.dumpmandelas`
 
 Writes loaded scene-clone definitions and the current World scene paths to
-`FUSE-mandelas.json`. Use it when a scene clone resolves to the wrong building —
+`FUSE-mandelas.json`. Use it when a scene clone resolves to the wrong building â€”
 compare the recorded source path against the base game scene path.
 
 ### `/fuse.dumpprogression`
@@ -242,9 +242,9 @@ testing reload behavior.
 
 ## Related
 
-- [TROUBLESHOOTING.md](Troubleshooting) — which command to run for which symptom
-- [SETTINGS.md](Settings) — the debug overlays that complement these commands
-- [PACKAGE_AUTHOR_GUIDE.md](Package-Author-Guide) — using these while authoring
+- [TROUBLESHOOTING.md](Troubleshooting) â€” which command to run for which symptom
+- [SETTINGS.md](Settings) â€” the debug overlays that complement these commands
+- [PACKAGE_AUTHOR_GUIDE.md](Package-Author-Guide) â€” using these while authoring
 
 ---
 

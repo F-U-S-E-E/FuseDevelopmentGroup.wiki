@@ -1,4 +1,4 @@
-# FUSE Converter
+﻿# FUSE Converter
 
 Official drag-and-drop converter for legacy Railroader data mods.
 
@@ -51,7 +51,7 @@ That builds:
 
 `dist/FUSE-Converter.exe`
 
-The `dist/` folder is gitignored — locally-built binaries stay on your machine. Published builds are uploaded to GitHub Releases.
+The `dist/` folder is gitignored â€” locally-built binaries stay on your machine. Published builds are uploaded to GitHub Releases.
 
 The generated exe uses the FUSE logo from `tools/assets/fuse_converter.ico`.
 If PyInstaller is already installed, you can omit `-InstallPyInstaller`.
@@ -71,9 +71,9 @@ python tools\fuse_converter.py "C:\Path\To\LegacyMod" --out "C:\Steam\steamapps\
 ## fuse-convert (.NET CLI)
 
 `FUSE.ConverterCli` builds the `fuse-convert` binary: the C# converter
-(`FUSE.Converter`) plus the FUSE.Core validator in one convert → validate →
+(`FUSE.Converter`) plus the FUSE.Core validator in one convert â†’ validate â†’
 report pipeline. Every validation finding is rendered with a fix-hint from the
-catalog embedded in FUSE.Core — what's wrong, why it matters, and exactly how
+catalog embedded in FUSE.Core â€” what's wrong, why it matters, and exactly how
 to fix it.
 
 ```powershell
@@ -100,12 +100,12 @@ Exit codes (CI can gate conversion and validation separately):
 
 | Code | Meaning |
 | --- | --- |
-| `0` | Success — validation warnings allowed unless `--strict`. |
+| `0` | Success â€” validation warnings allowed unless `--strict`. |
 | `1` | Conversion failed. |
 | `2` | Validation errors (or `--strict` with validation warnings). |
 | `64` | Usage error. |
 
-Unlike the Python tool, `fuse-convert` takes mod **folders** only — extract a
+Unlike the Python tool, `fuse-convert` takes mod **folders** only â€” extract a
 zip (or place a bare JSON in a mod folder) before converting.
 
 ## Linux / Folder Batch Mode

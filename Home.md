@@ -1,4 +1,4 @@
-# FUSE
+﻿# FUSE
 
 FUSE is a Unity Mod Manager modding layer for Railroader. It loads FUSE data
 packages — route extensions, asset packs, audio packs, track graph changes, world
@@ -21,6 +21,7 @@ anything.
 - [Install, Convert, Or Author](Install-Convert-Or-Author) — choose the correct tool
 - [FAQ](FAQ) — legacy mods, multiplayer, saves, performance
 - [Settings](Settings) — every setting and its default
+- [Performance Testing](Performance-Testing) — reproducible load, menu, stutter, editor, and Toolshed acceptance
 - [Console Commands](Console-Commands) — every `/fuse.*` command
 - [Troubleshooting](Troubleshooting) — symptom to diagnostic
 - [Known Issues](Known-Issues) — current limitations

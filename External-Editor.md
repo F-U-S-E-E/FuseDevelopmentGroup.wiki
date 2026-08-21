@@ -1,7 +1,7 @@
-# FUSE External Editor
+﻿# FUSE External Editor
 
 The FUSE External Editor is a standalone desktop application for building FUSE
-packages outside the game — terrain, track graph, and scenery, with a live link
+packages outside the game â€” terrain, track graph, and scenery, with a live link
 that pushes changes into a running Railroader session.
 
 It ships and versions independently of the mod. The in-game editor is not part of
@@ -16,7 +16,7 @@ the [Releases page](https://github.com/F-U-S-E-E/FuseDevelopmentGroup/releases):
 - `FUSE.ExternalEditor-v<ver>-linux-x64.zip`
 - `FUSE.ExternalEditor-v<ver>-osx-x64.zip`
 
-The bundles are self-contained — no .NET runtime install required. Extract and run
+The bundles are self-contained â€” no .NET runtime install required. Extract and run
 `FUSE.ExternalEditor`.
 
 The editor is game-free: it does not need Railroader installed to run. You only
@@ -27,18 +27,18 @@ to a matching mod build.
 
 ## First Run
 
-Point the editor at your game's `Mods` folder with **Set Mods…**. This is what
+Point the editor at your game's `Mods` folder with **Set Modsâ€¦**. This is what
 lets it save packages where the game will find them and lets the Live Bridge
 locate a running session. You only need to do it once.
 
 Then either:
 
-- **New Mod…** to start an empty package,
-- **Open FUSE Mod…** to load an existing `*.FUSE` package, or
-- **Convert Legacy…** to import a legacy mod directly, without running the
+- **New Modâ€¦** to start an empty package,
+- **Open FUSE Modâ€¦** to load an existing `*.FUSE` package, or
+- **Convert Legacyâ€¦** to import a legacy mod directly, without running the
   standalone converter first.
 
-**Save Mod…** writes the package back out.
+**Save Modâ€¦** writes the package back out.
 
 ## The Workspace
 
@@ -46,7 +46,7 @@ A central viewport with docked panels:
 
 | Panel | What it shows |
 | --- | --- |
-| **Entities** | The package's object tree — nodes, segments, scenery, and the rest |
+| **Entities** | The package's object tree â€” nodes, segments, scenery, and the rest |
 | **Selection** | Properties of what is currently selected |
 | **Track Graph** | Graph-level view of nodes and connections |
 | **Profile** | Elevation profile along the selection, with a running cut/fill figure in metres |
@@ -79,7 +79,7 @@ standard graph switches.
 
 ## Terrain
 
-**Open Terrain…** loads terrain to edit; **Save Terrain** writes it back.
+**Open Terrainâ€¦** loads terrain to edit; **Save Terrain** writes it back.
 
 Sculpting tools share a **Brush** with **Radius** and **Strength** controls:
 
@@ -92,7 +92,7 @@ Sculpting tools share a **Brush** with **Radius** and **Strength** controls:
 | **Noise** | Add height variation |
 | **Paint Terrain** | Paint surface types |
 
-Watch the **Profile** panel's cut/fill readout while grading — it is the fastest
+Watch the **Profile** panel's cut/fill readout while grading â€” it is the fastest
 way to tell whether an alignment is buildable or whether you are moving an
 unreasonable amount of earth.
 
@@ -104,16 +104,16 @@ Mapbox token, entered in the generation panel.
 
 Additional layers:
 
-- **NLCD** — land cover classification
-- **Veg** — vegetation
-- **Water** — water bodies
-- **Hillshade** — shaded relief, for reading terrain shape in the viewport
+- **NLCD** â€” land cover classification
+- **Veg** â€” vegetation
+- **Water** â€” water bodies
+- **Hillshade** â€” shaded relief, for reading terrain shape in the viewport
 
 ### OSM Overlay
 
 **Fetch OSM** pulls OpenStreetMap data for the current area and **OSM** toggles
-the overlay. Use it to trace real alignments — roads, existing rail, and water
-features — as a reference while placing track.
+the overlay. Use it to trace real alignments â€” roads, existing rail, and water
+features â€” as a reference while placing track.
 
 Both OSM and Mapbox data come from third-party services under their own licences
 and terms. Check those terms before redistributing anything derived from them in a
@@ -132,7 +132,7 @@ for reload. **Refresh** re-reads the connection state.
 The bridge is file-based: the editor writes a reload command into the package
 folder and the in-game mod picks it up, reporting a heartbeat back. The editor
 classifies the connection as stale when the heartbeat is more than five seconds
-old — if the panel shows stale, confirm the game is running, a map is loaded, and
+old â€” if the panel shows stale, confirm the game is running, a map is loaded, and
 the LiveBridge mod is enabled.
 
 The bridge is a development convenience. Verify a package by loading it normally
@@ -140,7 +140,7 @@ before publishing.
 
 ## Publishing A Package
 
-1. **Save Mod…** into your `Mods` folder.
+1. **Save Modâ€¦** into your `Mods` folder.
 2. Load it in-game normally, without the bridge.
 3. Run `/fuse.report` and `/fuse.validate <modId>` to confirm it is clean.
 4. Check `/fuse.conflicts` if other packages touch the same route.
@@ -150,10 +150,10 @@ that governs ids, dependencies, and optional references.
 
 ## Related
 
-- [PACKAGE_AUTHOR_GUIDE.md](Package-Author-Guide) — the authoring contract
-- [`schemas/FUSE_JSON_SCHEMA.md`](https://github.com/F-U-S-E-E/FuseDevelopmentGroup/blob/main/schemas/FUSE_JSON_SCHEMA.md) — the schema the editor writes
-- [FUSE_CONVERTER.md](Converter) — batch and CLI conversion
-- [CONSOLE_COMMANDS.md](Console-Commands) — verifying in-game
+- [PACKAGE_AUTHOR_GUIDE.md](Package-Author-Guide) â€” the authoring contract
+- [`schemas/FUSE_JSON_SCHEMA.md`](https://github.com/F-U-S-E-E/FuseDevelopmentGroup/blob/main/schemas/FUSE_JSON_SCHEMA.md) â€” the schema the editor writes
+- [FUSE_CONVERTER.md](Converter) â€” batch and CLI conversion
+- [CONSOLE_COMMANDS.md](Console-Commands) â€” verifying in-game
 
 ---
 

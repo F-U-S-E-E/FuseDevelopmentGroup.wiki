@@ -1,4 +1,4 @@
-# Railroader base-game map-authoring audit
+﻿# Railroader base-game map-authoring audit
 
 This audit compares the observable Railroader map contract in the decompiled
 2026.1 source with FUSE native schema, FUSE runtime behavior, and both Tile

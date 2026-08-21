@@ -1,14 +1,14 @@
-# Known Issues
+﻿# Known Issues
 
 Current limitations, unsupported content, and known interactions. For debugging a
 specific symptom, see [TROUBLESHOOTING.md](Troubleshooting).
 
 ## Out Of Scope
 
-Not defects — content FUSE does not aim to support in this release.
+Not defects â€” content FUSE does not aim to support in this release.
 
 - **The full public in-game editor workflow.** The standalone external editor
-  ships instead — see [EXTERNAL_EDITOR.md](External-Editor).
+  ships instead â€” see [EXTERNAL_EDITOR.md](External-Editor).
 - **Rolling stock, locomotive, and car mods**, except audio-only horn, whistle, and
   bell packs, which convert.
 - **Arbitrary legacy script mods.** Only data, asset, audio, and supported runtime
@@ -31,15 +31,15 @@ Constraints from Railroader itself, not from FUSE.
 
 ## Experimental Features
 
-Off by default. Enabling one is a testing decision — back up your save first. See
+Off by default. Enabling one is a testing decision â€” back up your save first. See
 [SETTINGS.md](Settings#experimental).
 
 - **Early scene-path suppression** (`EnableExperimentalEarlyScenePathSuppression`).
-- **Targeted terrain invalidation** (`EnableTargetedTerrainInvalidation`) — a
+- **Targeted terrain invalidation** (`EnableTargetedTerrainInvalidation`) â€” a
   significant load-time win, but timing-sensitive because masks load
   asynchronously. Falls back to a full rebuild when no footprint was captured.
 - **Runtime authoring mutations.**
-- **`/fuse.reapply` and `/fuse.restore`** — recovery and testing commands that
+- **`/fuse.reapply` and `/fuse.restore`** â€” recovery and testing commands that
   refuse to run mid-session without `--force`.
 
 ## External Mod Conflicts
@@ -82,7 +82,7 @@ clean:
 - Location and area ordering in the company window, which depends on both
   converted area order data and base-game runtime ordering
 - Progression visibility timing
-- Map mask visuals — terrain flattening, tree cutting, and height masks
+- Map mask visuals â€” terrain flattening, tree cutting, and height masks
 
 ## Reporting
 

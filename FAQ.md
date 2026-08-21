@@ -1,12 +1,12 @@
-# Frequently Asked Questions
+﻿# Frequently Asked Questions
 
 ## General
 
 ### What is FUSE?
 
-A Unity Mod Manager modding layer for Railroader. It loads FUSE data packages —
+A Unity Mod Manager modding layer for Railroader. It loads FUSE data packages â€”
 route extensions, asset packs, audio packs, track graph changes, world scenery,
-operations, and progression data — and provides drop-in compatibility for legacy
+operations, and progression data â€” and provides drop-in compatibility for legacy
 Railloader, Strange Customs, ConfusingSupplements, For Your Convenience, and
 Alina's Map Mod packages.
 
@@ -33,12 +33,12 @@ Yes, under the GNU Affero General Public License v3.0. See
 
 ### Can I disable a package without deleting it?
 
-Yes — uncheck it in Unity Mod Manager. FUSE respects UMM's enabled checkbox for
+Yes â€” uncheck it in Unity Mod Manager. FUSE respects UMM's enabled checkbox for
 any package folder UMM can see, and skips its track and data files.
 
 ### Why isn't my package loading?
 
-Run `/fuse.loaded`. If the package is not listed at all, FUSE never discovered it —
+Run `/fuse.loaded`. If the package is not listed at all, FUSE never discovered it â€”
 check that it is in `Railroader/Mods` and enabled in UMM. If it is listed as
 faulted, it was found but failed to apply; `FUSE.log` names the package and the
 phase that failed.
@@ -60,7 +60,7 @@ No. A package that faults is reported and skipped; unrelated packages still load
 ### Can I run my old mods?
 
 RailLoader JSON data mods can convert. Run them through the converter to produce
-a `*.FUSE` package — see
+a `*.FUSE` package â€” see
 [MIGRATION_FROM_LEGACY.md](Migrating-From-Legacy-Mods). Asset packs and Alina
 map-tile packages install directly because FUSE loads their supported legacy
 formats; converting them would only create a misleading empty wrapper.
@@ -70,7 +70,7 @@ locomotive, and car mods, except audio definitions FUSE can import.
 
 ### Can I run the legacy and converted versions of a route together?
 
-No — not for normal play. Both claim the same object ids and you get duplicated
+No â€” not for normal play. Both claim the same object ids and you get duplicated
 track, industries, or buildings. `/fuse.conflicts` reports it. Loading both is
 supported only as a deliberate conflict test.
 
@@ -85,7 +85,7 @@ updated.
 ### Does FUSE work in multiplayer?
 
 In compatibility mode only. FUSE does not sync package contents over the network.
-Every host and client applies its own local package stack — the same expectation
+Every host and client applies its own local package stack â€” the same expectation
 legacy Railloader had, where everyone installs the same mods.
 
 ### What do all players need?
@@ -108,13 +108,13 @@ private tests behave like RailLoader. See [SETTINGS.md](Settings#multiplayer).
 ### Will FUSE break my saves?
 
 Back them up before installing, updating, or changing your package list. A save
-made with packages loaded depends on the world those packages created — removing a
+made with packages loaded depends on the world those packages created â€” removing a
 package that a save relies on changes what that save can load.
 
 ### Can I remove FUSE later?
 
 Yes. Remove your `*.FUSE` packages first, then FUSE itself, then restore your
-previous mods and save backup. Order matters — see
+previous mods and save backup. Order matters â€” see
 [GETTING_STARTED.md](Getting-Started#uninstalling).
 
 ### Are the experimental commands safe?
@@ -130,7 +130,7 @@ reload behavior.
 ### FUSE is slow to load / the game stutters.
 
 Turn on `EnableFrameSpikeDiagnostics` to log frames over the threshold, then check
-`FUSE.log` for what is spiking. It is a measurement tool — it identifies the cause
+`FUSE.log` for what is spiking. It is a measurement tool â€” it identifies the cause
 rather than fixing it. See [SETTINGS.md](Settings#performance-diagnostics).
 
 Note that load time scales with how much your packages actually change: track
@@ -142,6 +142,9 @@ find expensive work in FUSE's own per-frame pump; correlate that timestamp with
 the surrounding game and third-party logs instead. Equipment warm-up completion
 lines include the slowest asset store and how many stores crossed the slow-store
 threshold, which is the useful evidence for a buy-menu delay report.
+
+For a release-quality before/after run, follow
+[Performance Acceptance Testing](Performance-Testing).
 
 ### Should I leave the debug overlays on?
 
@@ -157,7 +160,7 @@ Start with [PACKAGE_AUTHOR_GUIDE.md](Package-Author-Guide), then the schema at
 
 ### Is there an editor?
 
-The standalone desktop editor ships as its own download — see
+The standalone desktop editor ships as its own download â€” see
 [EXTERNAL_EDITOR.md](External-Editor). The full in-game editor workflow is not
 part of this release.
 

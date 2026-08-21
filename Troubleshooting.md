@@ -1,4 +1,4 @@
-# Troubleshooting
+﻿# Troubleshooting
 
 ## First Checks
 
@@ -32,7 +32,7 @@ Also include console output or screenshots for:
 
 ### I Want A Live Debug Console
 
-Open **FUSE → Tools → Live Diagnostics → Open Live Console**. On Windows this
+Open **FUSE â†’ Tools â†’ Live Diagnostics â†’ Open Live Console**. On Windows this
 opens a continuously scrolling mirror of `FUSE.log` for a second monitor. Stop
 it from the same page before exiting; the console's Close command is disabled so
 closing that optional diagnostics window cannot terminate Railroader. On other
@@ -59,7 +59,7 @@ the first click happened before or after that line.
 
 Run `/fuse.loaded` and `/fuse.report`. Check `FUSE.log` for the package id and phase. Package failures should not prevent unrelated packages from loading.
 
-For an author-ready report, open **FUSE → Mods**, select the affected package,
+For an author-ready report, open **FUSE â†’ Mods**, select the affected package,
 and use **Copy Mod Info**. Its actionable diagnostic names the package and
 source root, shows both relative and absolute filenames, includes JSON
 property/line/position and validation code when available, contrasts the
@@ -79,7 +79,7 @@ Check whether it is a regular asset pack item or a scene clone. For scene clones
 
 Run `/fuse.dumpgraph` and `/fuse.dumpruntimegraph`. The files are written to the main Railroader folder as `FUSE-original-graph.json` and `FUSE-runtime-graph.json`.
 
-Open **FUSE → Tools → Mod Conflicts** before assuming one track mod is broken.
+Open **FUSE â†’ Tools â†’ Mod Conflicts** before assuming one track mod is broken.
 The page groups conflicts by the two packages involved and lists the exact
 objects and winning/merge behavior. "Potential track-layout overlap" is an
 advisory: FUSE found multiple nearby authored nodes but kept both packages

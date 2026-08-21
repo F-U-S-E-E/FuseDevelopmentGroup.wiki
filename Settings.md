@@ -1,6 +1,6 @@
-# Settings Reference
+﻿# Settings Reference
 
-FUSE has 29 settings. Most players never need to change any of them — the
+FUSE has 29 settings. Most players never need to change any of them â€” the
 defaults are the supported configuration, and the majority of these switches are
 diagnostic tools rather than features.
 
@@ -8,12 +8,12 @@ diagnostic tools rather than features.
 
 Settings resolve from three layers, each overriding the one before it:
 
-1. **Built-in defaults** — compiled into FUSE. Used when nothing else specifies a
+1. **Built-in defaults** â€” compiled into FUSE. Used when nothing else specifies a
    value.
-2. **`Info.json`** — the `Settings` object in `Railroader/Mods/FUSE/Info.json`.
+2. **`Info.json`** â€” the `Settings` object in `Railroader/Mods/FUSE/Info.json`.
    The shipped file lists 14 of the 29; any setting absent from the file falls back
    to its built-in default, and you can add a missing one by name to set it.
-3. **User settings** — `settings.json`, written by the in-game FUSE menu.
+3. **User settings** â€” `settings.json`, written by the in-game FUSE menu.
 
 The user settings file wins over `Info.json`. It lives at:
 
@@ -23,7 +23,7 @@ The user settings file wins over `Info.json`. It lives at:
 
 Changing a setting through the FUSE menu writes it to that file, so an edit made
 in-game survives a mod update that replaces `Info.json`. Conversely, editing
-`Info.json` has no visible effect if the same key was already set in-game — clear
+`Info.json` has no visible effect if the same key was already set in-game â€” clear
 it from `settings.json` first.
 
 If `Info.json` is missing or fails to parse, FUSE logs the problem and falls back
@@ -38,9 +38,9 @@ The handful of settings that change how the game plays or looks.
 
 ### `EnableEnhancedLoadingScreen`
 
-**Default: `true`** — the only setting that ships enabled.
+**Default: `true`** â€” the only setting that ships enabled.
 
-Replaces the stock "Loading…" screen with staged progress and a current-step
+Replaces the stock "Loadingâ€¦" screen with staged progress and a current-step
 label that stays up until FUSE's post-load pipeline finishes. Turning it off falls
 the whole feature back to the untouched stock screen.
 
@@ -60,10 +60,10 @@ Randomizes each car's visual condition when it spawns, within the range below.
 
 ### `RandomVisualConditionMin` / `RandomVisualConditionMax`
 
-**Defaults: `0.6` and `1.0`**, clamped to the range 0–1.
+**Defaults: `0.6` and `1.0`**, clamped to the range 0â€“1.
 
 The spawn randomization range, used only when `RandomizeVisualConditionOnSpawn` is
-on. The default span — mostly presentable cars up to factory-fresh — mirrors the
+on. The default span â€” mostly presentable cars up to factory-fresh â€” mirrors the
 legacy behavior players already expect.
 
 ### `ShowLegacyModsInUmm`
@@ -81,7 +81,7 @@ legacy packages.
 
 **Default: `true`**
 
-On startup, FUSE asks GitHub — which holds the canonical versioning — whether a
+On startup, FUSE asks GitHub â€” which holds the canonical versioning â€” whether a
 newer *stable* release exists. If one does, it shows a non-blocking notice: a
 one-time toast on the next map load, plus an "Update available" line with a
 download button on the FUSE window's Status page. It never blocks play, and a
@@ -95,7 +95,7 @@ entirely. The download link points at Nexus for a Nexus-installed copy and at
 GitHub otherwise.
 
 Turn this off to stop the automatic startup check from making any network
-request. The manual `/fuse.update` command still checks on demand — run it to see
+request. The manual `/fuse.update` command still checks on demand â€” run it to see
 the current status or force a re-check.
 
 ## Multiplayer
@@ -106,8 +106,8 @@ the current status or force a re-check.
 
 Advanced. When FUSE mounts a mod asset pack directly (the normal case without
 AssetLoader), the pack's first deserialization each map load goes through the
-game's own `ContainerSerialization.Deserialize` entry point — exactly what the
-game does for a natively loaded pack — so old-loader Harmony patches on that
+game's own `ContainerSerialization.Deserialize` entry point â€” exactly what the
+game does for a natively loaded pack â€” so old-loader Harmony patches on that
 method apply to mod packs too. LegosLibraryOfStuff injects its clone
 definitions (repaint liveries, LLW tender swaps) there; without this, clones of
 mod-pack cars never existed and saves referencing them showed "orphaned cars".
@@ -134,7 +134,7 @@ guarantee in multiplayer.
 
 ### `MirrorInfoToPlayerLog`
 
-**Default: `false`** · *not in the shipped `Info.json`*
+**Default: `false`** Â· *not in the shipped `Info.json`*
 
 Mirrors FUSE's info-level log lines into Unity's `Player.log` in addition to
 `FUSE.log`. Useful when correlating FUSE activity against base-game or other-mod
@@ -145,7 +145,7 @@ log output on one timeline.
 **Default: `false`**
 
 Expands the per-package detail in the apply report. Turn this on before
-reproducing an issue for a bug report — the extra detail usually identifies the
+reproducing an issue for a bug report â€” the extra detail usually identifies the
 offending object without a second reproduction.
 
 ### `MirrorAssetPacksToLocalLow`
@@ -158,7 +158,7 @@ setups where asset packs are not found in their normal location.
 ## Diagnostic Overlays
 
 Author and debugging tools. All default to off, and none of them are intended to
-be left on during normal play — the overlays draw every frame.
+be left on during normal play â€” the overlays draw every frame.
 
 ### `ShowAdvancedHealthDetails`
 
@@ -168,20 +168,20 @@ Expands the FUSE menu's health display with advanced detail.
 
 ### `ShowTrackDebugOverlay` / `ShowTrackDebugSpanPaths`
 
-**Default: `false`** · *neither is in the shipped `Info.json`*
+**Default: `false`** Â· *neither is in the shipped `Info.json`*
 
 Draws the track debug overlay, and within it the span paths. `ShowTrackDebugSpanPaths`
-is a sub-toggle — it needs the overlay on to show anything.
+is a sub-toggle â€” it needs the overlay on to show anything.
 
 ### `ShowSceneryDebugOverlay` / `ShowSceneryDebugAdvanced`
 
-**Default: `false`** · *neither is in the shipped `Info.json`*
+**Default: `false`** Â· *neither is in the shipped `Info.json`*
 
 The scenery equivalent: an overlay plus its advanced-detail sub-toggle.
 
 ### `ShowWorldLabelsOverlay`
 
-**Default: `false`** · *not in the shipped `Info.json`*
+**Default: `false`** Â· *not in the shipped `Info.json`*
 
 The master switch for in-world labels on FUSE objects. The five per-kind toggles
 below only matter when this is on.
@@ -211,12 +211,12 @@ actually need them.
 **Default: `false`**
 
 Logs a line whenever a frame takes longer than the threshold below. This is a
-measurement tool for attributing stutter, not a fix — it does not make anything
+measurement tool for attributing stutter, not a fix â€” it does not make anything
 faster. Takes effect immediately, without a restart.
 
 ### `FrameSpikeThresholdMs`
 
-**Default: `100`**, clamped to **20–500**.
+**Default: `100`**, clamped to **20â€“500**.
 
 The frame duration that counts as a spike. 100 ms is roughly a clearly felt hitch
 at any refresh rate without flagging ordinary frame-time noise.
@@ -238,7 +238,7 @@ appear.
 **Default: `false`**
 
 Forces the constrained-VRAM scenery policy on hardware that would not otherwise
-trigger it — a test override for reproducing low-VRAM behavior on a larger card.
+trigger it â€” a test override for reproducing low-VRAM behavior on a larger card.
 
 **Restart the game before collecting a comparison capture.** The setting persists,
 but the policy it selects is chosen during startup.
@@ -254,7 +254,7 @@ the host's prior mode when it unloads.
 ## Experimental
 
 Off by default and not part of a supported configuration. Enabling one is a
-testing decision — back up your save first.
+testing decision â€” back up your save first.
 
 ### `EnableExperimentalEarlyScenePathSuppression`
 
@@ -265,7 +265,7 @@ be re-enabled mid-session once a map is loaded.
 
 ### `EnableTargetedTerrainInvalidation`
 
-**Default: `false`** · *not in the shipped `Info.json`*
+**Default: `false`** Â· *not in the shipped `Info.json`*
 
 Narrows the post-apply terrain rebuild to only the tiles FUSE actually touched,
 instead of a full teardown and reload. A significant load-time win, but
@@ -288,8 +288,8 @@ object by name or set them through the FUSE menu:
 
 ## Related
 
-- [CONSOLE_COMMANDS.md](Console-Commands) — the commands these overlays complement
-- [TROUBLESHOOTING.md](Troubleshooting) — which diagnostic to enable for which symptom
+- [CONSOLE_COMMANDS.md](Console-Commands) â€” the commands these overlays complement
+- [TROUBLESHOOTING.md](Troubleshooting) â€” which diagnostic to enable for which symptom
 
 ---
 
