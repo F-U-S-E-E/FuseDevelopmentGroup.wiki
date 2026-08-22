@@ -1,12 +1,12 @@
-﻿# FUSE Authoring Recipes
+# FUSE Authoring Recipes
 
-This page answers the common â€œhow do I do this?â€ questions. The
+This page answers the common “how do I do this?” questions. The
 [JSON schema reference](https://github.com/F-U-S-E-E/FuseDevelopmentGroup/blob/main/schemas/FUSE_JSON_SCHEMA.md) remains the field-by-field
 contract.
 
 ## Start A Package
 
-The easiest route is Tile Editor â†’ **New Mod**. For hand-authored native data,
+The easiest route is Tile Editor → **New Mod**. For hand-authored native data,
 create one package folder containing `Info.json` and one or more
 `*.fuse.json` files. Point `FuseDataFiles` at every fragment:
 
@@ -72,7 +72,7 @@ an unambiguous owning layer.
 A rail industry component changes freight on cars spotted over a TrackSpan. It
 does **not** place a visible coal chute, water column, or fuel stand.
 
-1. Create/select a town and industry in Tile Editor â†’ `F9` â†’ **Operations**.
+1. Create/select a town and industry in Tile Editor → `F9` → **Operations**.
 2. Create a whole, partial, or multi-segment TrackSpan from selected track.
 3. Add a `loader`, `unloader`, `formulaic`, `teamTrack`, `interchange`, or other
    component to the industry.
@@ -90,13 +90,13 @@ Choose the implementation that matches the asset:
   its outlet, animation, transfer, storage, and interaction behavior.
 
 Do not split one custom facility between a scenery clone and an unrelated
-operations loader. That creates the â€œtank in one place, loading point in anotherâ€
+operations loader. That creates the “tank in one place, loading point in another”
 failure. The visible object and its service points must share the same placed
 root/transform contract.
 
 ## Move A Base-Game Object Or Town Sign
 
-Open `F9` â†’ **Objects**, disable Track Geometry if it blocks selection, then click
+Open `F9` → **Objects**, disable Track Geometry if it blocks selection, then click
 the object. Save its move/rotate/scale/visibility override as a scene clone or
 mandela entry. Thin signs have a screen-space picking halo, and shared town/map
 roots are blocked so one click cannot move an entire scene hierarchy.
@@ -106,7 +106,7 @@ roots are blocked so one click cannot move an entire scene hierarchy.
 Use **Spliney** for roads, rivers, bridges, and trestles. Base-game spline control
 points are editable; the first change writes a same-name override into the active
 layer. A legacy scene path such as `World/Roads Sylva/Chipper Curve` remains a
-scene pathâ€”it is not an asset identifier.
+scene path—it is not an asset identifier.
 
 Use **Objects/Mandela** for individual scene objects and **Scenery** for asset-pack
 models. They have different ownership and runtime rebuild paths.
@@ -145,7 +145,7 @@ panel or retaining-wall block into a distorted mesh.
 
 Choose exactly one source: `assetIdentifier` is portable and recommended;
 `prefab` accepts a safe FUSE prefab/scene-path URI for advanced stock-object
-cloning. The Tile Editor exposes this as **Geo â†’ Spliney â†’ Fence / Wall** and
+cloning. The Tile Editor exposes this as **Geo → Spliney → Fence / Wall** and
 rebuilds the repeated modules while its point handles remain editable. This is
 native FUSE only; the legacy RailLoader spline schema has no equivalent.
 

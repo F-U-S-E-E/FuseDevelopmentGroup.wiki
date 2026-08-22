@@ -1,4 +1,4 @@
-﻿# Performance Acceptance Testing
+# Performance Acceptance Testing
 
 Use this procedure for FUSE, Tile Editor, and Toolshed performance reports. It
 separates load-screen work, ordinary gameplay, streaming, editor work, and
@@ -40,7 +40,7 @@ third-party exceptions so one visible pause is not assigned to the wrong mod.
 - Stand still for two minutes, then run or drive through a scenery-heavy area
   for two minutes. Include at least one teleport/camera turn if that reproduced
   the original report.
-- Any repeating 2â€“4 second pause must align to a timestamped frame-spike line.
+- Any repeating 2–4 second pause must align to a timestamped frame-spike line.
   Record GC deltas, queue depths, and `fusePumpWorstPhase`.
 - `none measured` is a valid result: it means the expensive phase was outside
   FUSE's runtime pump and the surrounding Player/FUSE log lines must be used.

@@ -1,4 +1,4 @@
-﻿# Install, Convert, Or Author?
+# Install, Convert, Or Author?
 
 These are three different jobs. Choose the row that matches what you are trying
 to do before downloading a tool.
@@ -33,10 +33,10 @@ not the same operation.
 For players, distribute one FUSE Suite download/installer with clearly marked
 components:
 
-- FUSE Core â€” required
-- Toolshed â€” optional gameplay companion
-- FUSE Narrow Gauge â€” optional gauge renderer
-- Tile Editor â€” optional authoring tool; never required to play a FUSE map
+- FUSE Core — required
+- Toolshed — optional gameplay companion
+- FUSE Narrow Gauge — optional gauge renderer
+- Tile Editor — optional authoring tool; never required to play a FUSE map
 
 Keep those as separate assemblies and projects. A bug in an authoring tool or
 optional gameplay feature should not prevent FUSE Core from loading a save or

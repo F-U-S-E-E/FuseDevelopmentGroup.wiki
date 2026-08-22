@@ -1,8 +1,8 @@
-﻿# Migrating From Legacy Mods
+# Migrating From Legacy Mods
 
 FUSE replaces the legacy Railroader modding stack. This guide covers moving an
-existing install â€” Railloader, Strange Customs, ConfusingSupplements, For Your
-Convenience, or Alina's Map Mod â€” over to FUSE packages.
+existing install — Railloader, Strange Customs, ConfusingSupplements, For Your
+Convenience, or Alina's Map Mod — over to FUSE packages.
 
 If you are setting up a fresh install with no legacy mods, you do not need this
 page. See [GETTING_STARTED.md](Getting-Started).
@@ -34,7 +34,7 @@ What does not carry over:
   reported instead of being silently converted.
 - **Rolling stock, locomotive, and car mods**, except audio definitions.
 - **Signals.**
-- **Three-way switches** â€” Railroader does not support them as standard graph
+- **Three-way switches** — Railroader does not support them as standard graph
   switches, so legacy content authoring one has an authoring problem that predates
   FUSE.
 
@@ -50,7 +50,7 @@ migrating.
 The same applies to the loaders themselves. FUSE detects a leftover
 `Railloader.dll`, `Railloader.Injector.dll`, or `Railloader.Interchange.dll` in
 the install and warns about it, both on disk and among loaded assemblies. Take
-the warning seriously â€” it means two loaders are live at once.
+the warning seriously — it means two loaders are live at once.
 
 Loading both is supported only as a deliberate conflict test.
 
@@ -65,12 +65,12 @@ the step people skip and regret.
 
 List your legacy mods and sort them into three groups:
 
-- **Convertible data mods** (routes, scenery, industries, supported audio JSON) â€” these convert.
-- **Direct-install data** (asset packs and Alina map tiles) â€” install the original
+- **Convertible data mods** (routes, scenery, industries, supported audio JSON) — these convert.
+- **Direct-install data** (asset packs and Alina map tiles) — install the original
   package through the FUSE installer; do not run it through the converter.
-- **Script mods** (`.dll` logic) â€” these do not convert; check whether a FUSE-native
+- **Script mods** (`.dll` logic) — these do not convert; check whether a FUSE-native
   equivalent exists.
-- **Rolling stock** â€” out of scope except audio.
+- **Rolling stock** — out of scope except audio.
 
 ### 3. Convert the data mods
 
@@ -103,7 +103,7 @@ dropping it:
 | `repaired` | Invalid legacy data was fixed. Worth a look, but generally fine. |
 | `preserved` | Kept in the package but without full runtime behavior yet. |
 | `dependency-required` | Works once you install the named dependency. |
-| `unresolved` | A reference could not be resolved â€” needs manual repair. |
+| `unresolved` | A reference could not be resolved — needs manual repair. |
 | `unsupported` | FUSE intentionally does not support this. Named in the report. |
 | `error` | Conversion failed. Do not ship or rely on this package. |
 
@@ -120,7 +120,7 @@ Once the converted package is in place, remove or disable the legacy original.
 Both cannot be active.
 
 Remove the legacy loader itself only after every data mod you care about has been
-converted and verified â€” you may want to go back.
+converted and verified — you may want to go back.
 
 ### 6. Install dependencies
 
@@ -139,7 +139,7 @@ Load a map and check:
 /fuse.conflicts
 ```
 
-A clean migration shows zero faults and zero conflicts. Then look at the world â€”
+A clean migration shows zero faults and zero conflicts. Then look at the world —
 location list, progression visibility, and terrain masks are the things that look
 wrong in ways a report will not catch.
 
@@ -152,7 +152,7 @@ The legacy loader. FUSE reads Railloader's package metadata directly, including
 ordering relationships you already established carry across.
 
 Remove `Railloader.dll`, `Railloader.Injector.dll`, and
-`Railloader.Interchange.dll` once you have migrated â€”
+`Railloader.Interchange.dll` once you have migrated —
 FUSE warns while they remain.
 
 ### Strange Customs
@@ -163,7 +163,7 @@ requirement skips only that fragment rather than faulting the whole stack.
 
 ### ConfusingSupplements / For Your Convenience
 
-Data content converts. Any script-driven behavior does not â€” check the conversion
+Data content converts. Any script-driven behavior does not — check the conversion
 report for what was classified `unsupported`.
 
 ### Alina's Map Mod
@@ -182,7 +182,7 @@ Reconvert a package when:
 
 ## If Something Goes Wrong
 
-Restore your backup â€” that is what it is for. Then narrow the problem down to a
+Restore your backup — that is what it is for. Then narrow the problem down to a
 single package by disabling packages until the symptom disappears, and file a
 report with the conversion report for that one package attached.
 
@@ -191,9 +191,9 @@ that explains them.
 
 ## Related
 
-- [FUSE_CONVERTER.md](Converter) â€” full converter reference
-- [GETTING_STARTED.md](Getting-Started) â€” installing FUSE itself
-- [KNOWN_ISSUES.md](Known-Issues) â€” known legacy interaction problems
+- [FUSE_CONVERTER.md](Converter) — full converter reference
+- [GETTING_STARTED.md](Getting-Started) — installing FUSE itself
+- [KNOWN_ISSUES.md](Known-Issues) — known legacy interaction problems
 
 ---
 

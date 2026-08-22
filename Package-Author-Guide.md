@@ -1,4 +1,4 @@
-﻿# Package Author Guide
+# Package Author Guide
 
 This guide is the short public authoring contract for FUSE packages. The full schema is documented in [`../schemas/FUSE_JSON_SCHEMA.md`](https://github.com/F-U-S-E-E/FuseDevelopmentGroup/blob/main/schemas/FUSE_JSON_SCHEMA.md) and `schemas/fuse-mod.schema.json`.
 

@@ -1,4 +1,4 @@
-﻿**[FUSE](Home)**
+**[FUSE](Home)**
 
 **Players**
 

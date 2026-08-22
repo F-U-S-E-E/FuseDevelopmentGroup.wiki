@@ -1,4 +1,4 @@
-﻿# FUSE Installer
+# FUSE Installer
 
 `fuse_installer.py` installs mod packages from zip files into the base folder's
 `Mods` directory. It is designed for a bundled `FUSE-Installer.exe`, so users can

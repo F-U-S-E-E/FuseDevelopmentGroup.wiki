@@ -1,4 +1,4 @@
-﻿# FUSE
+# FUSE
 
 FUSE is a Unity Mod Manager modding layer for Railroader. It loads FUSE data
 packages — route extensions, asset packs, audio packs, track graph changes, world
